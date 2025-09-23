@@ -1,6 +1,6 @@
 # ================================
 # Bank Management System (Class 12 CBSE Project)
-# Author: Your Name
+# Author: Arjit Dubey, Aditya Gupta, JAiveer Yadav
 # ================================
 
 import mysql.connector as sql
